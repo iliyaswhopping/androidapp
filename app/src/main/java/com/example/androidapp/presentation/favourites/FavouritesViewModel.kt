@@ -3,9 +3,6 @@ package com.example.androidapp.presentation.favourites
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import androidx.lifecycle.viewmodel.initializer
-import androidx.lifecycle.viewmodel.viewModelFactory
-import com.example.androidapp.di.AppContainer
 import com.example.androidapp.domain.model.Deck
 import com.example.androidapp.domain.repository.DeckRepository
 import com.example.androidapp.presentation.toUserMessage
@@ -69,9 +66,5 @@ class FavouritesViewModel(
 
     companion object {
         private const val TAG = "FavouritesViewModel"
-
-        val Factory = viewModelFactory {
-            initializer { FavouritesViewModel(AppContainer.deckRepository) }
-        }
     }
 }

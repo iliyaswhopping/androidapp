@@ -1,4 +1,4 @@
-package com.example.androidapp.data.repository
+    package com.example.androidapp.data.repository
 
 import com.example.androidapp.data.remote.DeckDto
 import com.example.androidapp.data.remote.FlashDeckApi
@@ -11,7 +11,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 
-// The real repository: gets decks from the API and turns DeckDto into Deck.
 class DeckRepositoryImpl(
     private val api: FlashDeckApi
 ) : DeckRepository {
@@ -19,7 +18,6 @@ class DeckRepositoryImpl(
     private val _favouriteIds = MutableStateFlow<Set<Int>>(emptySet())
     override val favouriteIds: StateFlow<Set<Int>> = _favouriteIds.asStateFlow()
 
-    // Last list we downloaded, so the detail screen does not need a new request.
     private var cachedDecks: List<Deck>? = null
 
     override suspend fun getDecks(): List<Deck> {

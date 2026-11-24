@@ -3,11 +3,7 @@ package com.example.androidapp.presentation.detail
 import android.util.Log
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
-import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewModelScope
-import androidx.lifecycle.viewmodel.initializer
-import androidx.lifecycle.viewmodel.viewModelFactory
-import com.example.androidapp.di.AppContainer
 import com.example.androidapp.domain.model.Deck
 import com.example.androidapp.domain.repository.DeckRepository
 import com.example.androidapp.presentation.toUserMessage
@@ -29,7 +25,6 @@ class DeckDetailViewModel(
     private val repository: DeckRepository
 ) : ViewModel() {
 
-    // Navigation puts the "deckId" argument from "deck/{deckId}" into SavedStateHandle.
     private val deckId: Int = checkNotNull(savedStateHandle["deckId"])
 
     private val _uiState = MutableStateFlow<DeckDetailUiState>(DeckDetailUiState.Loading)
@@ -80,14 +75,5 @@ class DeckDetailViewModel(
 
     companion object {
         private const val TAG = "DeckDetailViewModel"
-
-        val Factory = viewModelFactory {
-            initializer {
-                DeckDetailViewModel(
-                    savedStateHandle = createSavedStateHandle(),
-                    repository = AppContainer.deckRepository
-                )
-            }
-        }
     }
 }

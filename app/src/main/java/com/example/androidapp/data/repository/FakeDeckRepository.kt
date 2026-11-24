@@ -10,9 +10,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import java.io.IOException
 
-// SIS4 repository: behaves like a server without the internet.
-// Waits with delay() and can simulate an error with shouldFail = true.
-// Used in unit tests; can also replace DeckRepositoryImpl in AppContainer.
 class FakeDeckRepository(
     var shouldFail: Boolean = false,
     private val delayMillis: Long = 1_000

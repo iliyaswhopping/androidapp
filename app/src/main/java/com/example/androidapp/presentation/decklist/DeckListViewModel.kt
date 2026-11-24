@@ -3,9 +3,6 @@ package com.example.androidapp.presentation.decklist
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import androidx.lifecycle.viewmodel.initializer
-import androidx.lifecycle.viewmodel.viewModelFactory
-import com.example.androidapp.di.AppContainer
 import com.example.androidapp.domain.model.Deck
 import com.example.androidapp.domain.repository.DeckRepository
 import com.example.androidapp.presentation.toUserMessage
@@ -20,19 +17,15 @@ class DeckListViewModel(
     private val repository: DeckRepository
 ) : ViewModel() {
 
-    // Private: only the ViewModel can change the state.
     private val _uiState = MutableStateFlow(DeckListUiState())
-    // Public read-only: the screen can only read it.
     val uiState: StateFlow<DeckListUiState> = _uiState.asStateFlow()
 
-    // Full list from the repository. The screen gets only the filtered part.
     private var allDecks: List<Deck> = emptyList()
     private var isLoaded = false
 
     init {
         Log.d(TAG, "init")
         loadDecks()
-        // Favourites can change on the detail screen; keep the hearts in sync.
         viewModelScope.launch {
             repository.favouriteIds.collect { ids ->
                 _uiState.update { it.copy(favouriteIds = ids) }
@@ -40,7 +33,6 @@ class DeckListViewModel(
         }
     }
 
-    // ---- Events from the screen ----
 
     fun onSearchChange(query: String) {
         _uiState.update { it.copy(searchQuery = query) }
@@ -68,7 +60,7 @@ class DeckListViewModel(
                 _uiState.update { it.copy(categories = categories) }
                 showFilteredDecks()
             } catch (e: CancellationException) {
-                throw e // the ViewModel is being destroyed, this is not an error
+                throw e
             } catch (e: Exception) {
                 Log.d(TAG, "loadDecks failed", e)
                 _uiState.update { it.copy(loadState = DeckListLoadState.Error(e.toUserMessage())) }
@@ -76,7 +68,6 @@ class DeckListViewModel(
         }
     }
 
-    // Filtering and searching live here, not in the composable.
     private fun showFilteredDecks() {
         // While loading or on error there is nothing to filter yet.
         if (!isLoaded) return
@@ -100,10 +91,5 @@ class DeckListViewModel(
 
     companion object {
         private const val TAG = "DeckListViewModel"
-
-        // Tells Compose how to create this ViewModel (it needs a repository).
-        val Factory = viewModelFactory {
-            initializer { DeckListViewModel(AppContainer.deckRepository) }
-        }
     }
 }

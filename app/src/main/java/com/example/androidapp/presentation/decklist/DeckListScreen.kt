@@ -20,13 +20,15 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.androidapp.R
+import com.example.androidapp.Reminder.ReminderSection
 import com.example.androidapp.data.fake.sampleDecks
 import com.example.androidapp.domain.model.Deck
+import com.example.androidapp.presentation.auth.SignUpSection
 import com.example.androidapp.presentation.components.CategoryChip
 import com.example.androidapp.presentation.components.DeckCard
 import com.example.androidapp.presentation.components.EmptyState
@@ -35,14 +37,12 @@ import com.example.androidapp.presentation.components.LoadingState
 import com.example.androidapp.presentation.components.SectionHeader
 import com.example.androidapp.presentation.theme.AndroidappTheme
 import com.example.androidapp.presentation.theme.Spacing
-
-// Route: the only place that knows about the ViewModel.
-// It reads the state and passes it + event lambdas to the stateless screen.
+import org.koin.androidx.compose.koinViewModel
 @Composable
 fun DeckListRoute(
     onDeckClick: (Deck) -> Unit,
     onFavouritesClick: () -> Unit,
-    viewModel: DeckListViewModel = viewModel(factory = DeckListViewModel.Factory)
+    viewModel: DeckListViewModel = koinViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
@@ -55,8 +55,6 @@ fun DeckListRoute(
         onFavouritesClick = onFavouritesClick
     )
 }
-
-// Stateless screen: gets uiState and lambdas, does not know the ViewModel exists.
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DeckListScreen(
@@ -117,6 +115,8 @@ private fun DeckListContent(
     modifier: Modifier = Modifier
 ) {
     Column(modifier = modifier) {
+        if (!LocalInspectionMode.current) ReminderSection()
+        if (!LocalInspectionMode.current) SignUpSection()
         OutlinedTextField(
             value = uiState.searchQuery,
             onValueChange = onSearchChange,

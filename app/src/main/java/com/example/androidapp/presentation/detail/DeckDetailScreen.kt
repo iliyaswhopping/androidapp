@@ -26,7 +26,6 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.androidapp.R
 import com.example.androidapp.data.fake.sampleDecks
 import com.example.androidapp.domain.model.Deck
@@ -37,11 +36,12 @@ import com.example.androidapp.presentation.components.LoadingState
 import com.example.androidapp.presentation.components.SectionHeader
 import com.example.androidapp.presentation.theme.AndroidappTheme
 import com.example.androidapp.presentation.theme.Spacing
+import org.koin.androidx.compose.koinViewModel
 
 @Composable
 fun DeckDetailRoute(
     onBackClick: () -> Unit,
-    viewModel: DeckDetailViewModel = viewModel(factory = DeckDetailViewModel.Factory)
+    viewModel: DeckDetailViewModel = koinViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
