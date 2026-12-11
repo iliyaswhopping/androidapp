@@ -3,7 +3,6 @@
     "id": 1,
     "title": "German A1: Verbs",
     "category": "Languages",
-    "emoji": "🇩🇪",
     "description": "Basic German verbs you need every day. Great for the first months of learning.",
     "cards": [
       {
@@ -25,6 +24,66 @@
       {
         "front": "ankommen",
         "back": "to arrive"
+      },
+      {
+        "front": "sein",
+        "back": "to be"
+      },
+      {
+        "front": "haben",
+        "back": "to have"
+      },
+      {
+        "front": "essen",
+        "back": "to eat"
+      },
+      {
+        "front": "trinken",
+        "back": "to drink"
+      },
+      {
+        "front": "schlafen",
+        "back": "to sleep"
+      },
+      {
+        "front": "lesen",
+        "back": "to read"
+      },
+      {
+        "front": "schreiben",
+        "back": "to write"
+      },
+      {
+        "front": "arbeiten",
+        "back": "to work"
+      },
+      {
+        "front": "wohnen",
+        "back": "to live (in a place)"
+      },
+      {
+        "front": "kaufen",
+        "back": "to buy"
+      },
+      {
+        "front": "sehen",
+        "back": "to see"
+      },
+      {
+        "front": "hören",
+        "back": "to hear / to listen"
+      },
+      {
+        "front": "fahren",
+        "back": "to drive / to ride"
+      },
+      {
+        "front": "lernen",
+        "back": "to learn"
+      },
+      {
+        "front": "spielen",
+        "back": "to play"
       }
     ]
   },
@@ -32,7 +91,6 @@
     "id": 2,
     "title": "German A1: Seasons and Weather",
     "category": "Languages",
-    "emoji": "☀️",
     "description": "Words for the four seasons and the weather.",
     "cards": [
       {
@@ -54,6 +112,66 @@
       {
         "front": "der Schnee",
         "back": "snow"
+      },
+      {
+        "front": "der Regen",
+        "back": "rain"
+      },
+      {
+        "front": "die Sonne",
+        "back": "sun"
+      },
+      {
+        "front": "der Wind",
+        "back": "wind"
+      },
+      {
+        "front": "die Wolke",
+        "back": "cloud"
+      },
+      {
+        "front": "das Gewitter",
+        "back": "thunderstorm"
+      },
+      {
+        "front": "der Nebel",
+        "back": "fog"
+      },
+      {
+        "front": "das Wetter",
+        "back": "weather"
+      },
+      {
+        "front": "heiß",
+        "back": "hot"
+      },
+      {
+        "front": "kalt",
+        "back": "cold"
+      },
+      {
+        "front": "warm",
+        "back": "warm"
+      },
+      {
+        "front": "sonnig",
+        "back": "sunny"
+      },
+      {
+        "front": "bewölkt",
+        "back": "cloudy"
+      },
+      {
+        "front": "es regnet",
+        "back": "it is raining"
+      },
+      {
+        "front": "es schneit",
+        "back": "it is snowing"
+      },
+      {
+        "front": "die Temperatur",
+        "back": "temperature"
       }
     ]
   },
@@ -61,7 +179,6 @@
     "id": 3,
     "title": "Kazakh Basics",
     "category": "Languages",
-    "emoji": "🇰🇿",
     "description": "Simple everyday Kazakh words and phrases.",
     "cards": [
       {
@@ -79,6 +196,70 @@
       {
         "front": "Су",
         "back": "Water"
+      },
+      {
+        "front": "Сау болыңыз",
+        "back": "Goodbye (polite)"
+      },
+      {
+        "front": "Кешіріңіз",
+        "back": "Excuse me / Sorry"
+      },
+      {
+        "front": "Қалайсыз?",
+        "back": "How are you? (polite)"
+      },
+      {
+        "front": "Жақсы",
+        "back": "Good / Fine"
+      },
+      {
+        "front": "Менің атым ...",
+        "back": "My name is ..."
+      },
+      {
+        "front": "Нан",
+        "back": "Bread"
+      },
+      {
+        "front": "Үй",
+        "back": "House / Home"
+      },
+      {
+        "front": "Ана",
+        "back": "Mother"
+      },
+      {
+        "front": "Әке",
+        "back": "Father"
+      },
+      {
+        "front": "Дос",
+        "back": "Friend"
+      },
+      {
+        "front": "Мектеп",
+        "back": "School"
+      },
+      {
+        "front": "Кітап",
+        "back": "Book"
+      },
+      {
+        "front": "Бір",
+        "back": "One"
+      },
+      {
+        "front": "Екі",
+        "back": "Two"
+      },
+      {
+        "front": "Үш",
+        "back": "Three"
+      },
+      {
+        "front": "Қайырлы таң",
+        "back": "Good morning"
       }
     ]
   },
@@ -86,8 +267,7 @@
     "id": 4,
     "title": "English Phrasal Verbs That Every Student Should Know Before the IELTS Exam",
     "category": "Languages",
-    "emoji": "🇬🇧",
-    "description": "A deck with a very long title to check that the layout does not break.",
+    "description": "Useful phrasal verbs for IELTS speaking and writing.",
     "cards": [
       {
         "front": "give up",
@@ -104,6 +284,70 @@
       {
         "front": "figure out",
         "back": "to understand / to solve"
+      },
+      {
+        "front": "carry out",
+        "back": "to perform or complete a task"
+      },
+      {
+        "front": "come up with",
+        "back": "to think of an idea"
+      },
+      {
+        "front": "look forward to",
+        "back": "to feel happy about something in the future"
+      },
+      {
+        "front": "run out of",
+        "back": "to have none left"
+      },
+      {
+        "front": "get over",
+        "back": "to recover from"
+      },
+      {
+        "front": "turn down",
+        "back": "to refuse an offer"
+      },
+      {
+        "front": "bring up",
+        "back": "to start talking about a topic"
+      },
+      {
+        "front": "find out",
+        "back": "to discover information"
+      },
+      {
+        "front": "set up",
+        "back": "to establish or arrange"
+      },
+      {
+        "front": "go on",
+        "back": "to continue"
+      },
+      {
+        "front": "point out",
+        "back": "to draw attention to"
+      },
+      {
+        "front": "deal with",
+        "back": "to handle a problem"
+      },
+      {
+        "front": "break down",
+        "back": "to stop working (a machine)"
+      },
+      {
+        "front": "take up",
+        "back": "to start a new hobby"
+      },
+      {
+        "front": "cut down on",
+        "back": "to reduce the amount of"
+      },
+      {
+        "front": "keep up with",
+        "back": "to stay at the same level or speed as"
       }
     ]
   },
@@ -111,7 +355,6 @@
     "id": 5,
     "title": "Chemistry: Elements",
     "category": "Science",
-    "emoji": "🧪",
     "description": "Chemical symbols of the most common elements.",
     "cards": [
       {
@@ -133,6 +376,66 @@
       {
         "front": "Au",
         "back": "Gold"
+      },
+      {
+        "front": "He",
+        "back": "Helium"
+      },
+      {
+        "front": "C",
+        "back": "Carbon"
+      },
+      {
+        "front": "N",
+        "back": "Nitrogen"
+      },
+      {
+        "front": "Cl",
+        "back": "Chlorine"
+      },
+      {
+        "front": "K",
+        "back": "Potassium"
+      },
+      {
+        "front": "Ca",
+        "back": "Calcium"
+      },
+      {
+        "front": "Mg",
+        "back": "Magnesium"
+      },
+      {
+        "front": "Ag",
+        "back": "Silver"
+      },
+      {
+        "front": "Cu",
+        "back": "Copper"
+      },
+      {
+        "front": "Zn",
+        "back": "Zinc"
+      },
+      {
+        "front": "S",
+        "back": "Sulfur"
+      },
+      {
+        "front": "P",
+        "back": "Phosphorus"
+      },
+      {
+        "front": "Al",
+        "back": "Aluminium"
+      },
+      {
+        "front": "Pb",
+        "back": "Lead"
+      },
+      {
+        "front": "Hg",
+        "back": "Mercury"
       }
     ]
   },
@@ -140,7 +443,6 @@
     "id": 6,
     "title": "Physics Formulas",
     "category": "Science",
-    "emoji": "⚛️",
     "description": "Key formulas from school and first-year physics.",
     "cards": [
       {
@@ -158,6 +460,70 @@
       {
         "front": "Density",
         "back": "ρ = m / V"
+      },
+      {
+        "front": "Potential energy (gravity)",
+        "back": "E = m · g · h"
+      },
+      {
+        "front": "Speed",
+        "back": "v = s / t"
+      },
+      {
+        "front": "Acceleration",
+        "back": "a = (v − v₀) / t"
+      },
+      {
+        "front": "Weight (force of gravity)",
+        "back": "F = m · g"
+      },
+      {
+        "front": "Momentum",
+        "back": "p = m · v"
+      },
+      {
+        "front": "Mechanical work",
+        "back": "A = F · s"
+      },
+      {
+        "front": "Power",
+        "back": "P = A / t"
+      },
+      {
+        "front": "Pressure",
+        "back": "p = F / S"
+      },
+      {
+        "front": "Electric power",
+        "back": "P = U · I"
+      },
+      {
+        "front": "Hooke's law",
+        "back": "F = k · x"
+      },
+      {
+        "front": "Mass–energy equivalence",
+        "back": "E = m · c²"
+      },
+      {
+        "front": "Wave speed",
+        "back": "v = λ · f"
+      },
+      {
+        "front": "Frequency",
+        "back": "f = 1 / T"
+      },
+      {
+        "front": "Archimedes' force",
+        "back": "F = ρ · g · V"
+      },
+      {
+        "front": "Law of universal gravitation",
+        "back": "F = G · m₁ · m₂ / r²"
+      },
+      {
+        "front": "Centripetal acceleration",
+        "back": "a = v² / r"
       }
     ]
   },
@@ -165,7 +531,6 @@
     "id": 7,
     "title": "Biology: The Cell",
     "category": "Science",
-    "emoji": "🧬",
     "description": "Parts of the cell and what they do.",
     "cards": [
       {
@@ -179,81 +544,74 @@
       {
         "front": "Ribosome",
         "back": "Makes proteins"
-      }
-    ]
-  },
-  {
-    "id": 8,
-    "title": "Kotlin Basics",
-    "category": "Programming",
-    "emoji": "💻",
-    "description": "Core Kotlin keywords and ideas.",
-    "cards": [
-      {
-        "front": "val vs var",
-        "back": "val cannot be reassigned, var can"
       },
       {
-        "front": "data class",
-        "back": "A class that holds data, gets equals/toString/copy for free"
+        "front": "Cell membrane",
+        "back": "Controls what enters and leaves the cell"
       },
       {
-        "front": "?.",
-        "back": "Safe call: runs only if the value is not null"
+        "front": "Cytoplasm",
+        "back": "Jelly-like fluid where cell processes happen"
       },
       {
-        "front": "?:",
-        "back": "Elvis operator: default value when the left side is null"
-      }
-    ]
-  },
-  {
-    "id": 9,
-    "title": "Jetpack Compose",
-    "category": "Programming",
-    "emoji": "📱",
-    "description": "Layout building blocks of Jetpack Compose.",
-    "cards": [
-      {
-        "front": "Column",
-        "back": "Places children vertically"
+        "front": "Chloroplast",
+        "back": "Carries out photosynthesis in plant cells"
       },
       {
-        "front": "Row",
-        "back": "Places children horizontally"
+        "front": "Cell wall",
+        "back": "Rigid layer that supports a plant cell"
       },
       {
-        "front": "LazyColumn",
-        "back": "A scrolling vertical list that only draws visible items"
+        "front": "Vacuole",
+        "back": "Stores water and nutrients"
       },
       {
-        "front": "Scaffold",
-        "back": "Screen skeleton with slots for top bar, content and more"
-      }
-    ]
-  },
-  {
-    "id": 10,
-    "title": "Git Commands",
-    "category": "Programming",
-    "emoji": "🌿",
-    "description": "The Git commands you use every day.",
-    "cards": [
-      {
-        "front": "git add",
-        "back": "Stage changes for the next commit"
+        "front": "Golgi apparatus",
+        "back": "Packages and sends out proteins"
       },
       {
-        "front": "git commit -m",
-        "back": "Save staged changes with a message"
+        "front": "Endoplasmic reticulum",
+        "back": "Network that transports materials in the cell"
       },
       {
-        "front": "git push",
-        "back": "Upload commits to the remote repository"
+        "front": "Lysosome",
+        "back": "Breaks down waste with enzymes"
       },
       {
-        "front": "git pull",
-        "back": "Download and merge remote changes"
+        "front": "Centriole",
+        "back": "Helps animal cells divide"
+      },
+      {
+        "front": "Cytoskeleton",
+        "back": "Gives the cell its shape"
+      },
+      {
+        "front": "Nucleolus",
+        "back": "Makes ribosomes"
+      },
+      {
+        "front": "Chromosome",
+        "back": "DNA packed together with proteins"
+      },
+      {
+        "front": "Mitosis",
+        "back": "Division into two identical cells"
+      },
+      {
+        "front": "Meiosis",
+        "back": "Division that makes sex cells (gametes)"
+      },
+      {
+        "front": "Prokaryote",
+        "back": "Cell without a nucleus, e.g. bacteria"
+      },
+      {
+        "front": "Eukaryote",
+        "back": "Cell with a nucleus"
+      },
+      {
+        "front": "ATP",
+        "back": "Molecule that carries energy in the cell"
       }
     ]
   },
@@ -261,7 +619,6 @@
     "id": 11,
     "title": "History of Kazakhstan",
     "category": "History",
-    "emoji": "🏛️",
     "description": "Important dates from the history of Kazakhstan.",
     "cards": [
       {
@@ -269,12 +626,80 @@
         "back": "Kazakh Khanate founded"
       },
       {
+        "front": "1723",
+        "back": "Dzungar invasion, the \"Years of Great Disaster\""
+      },
+      {
+        "front": "1731",
+        "back": "Abulkhair Khan of the Junior Zhuz accepts Russian protection"
+      },
+      {
+        "front": "1837–1847",
+        "back": "Uprising of Kenesary Kasymuly"
+      },
+      {
+        "front": "1917",
+        "back": "Alash Orda autonomy proclaimed"
+      },
+      {
+        "front": "1920",
+        "back": "Kirghiz (Kazakh) ASSR created"
+      },
+      {
+        "front": "1932–1933",
+        "back": "Great famine (Asharshylyk)"
+      },
+      {
+        "front": "1936",
+        "back": "Kazakh SSR becomes a union republic"
+      },
+      {
+        "front": "1949",
+        "back": "First Soviet nuclear test at the Semipalatinsk test site"
+      },
+      {
+        "front": "1954",
+        "back": "Virgin Lands campaign begins"
+      },
+      {
+        "front": "1955",
+        "back": "Baikonur Cosmodrome founded"
+      },
+      {
+        "front": "1961",
+        "back": "Yuri Gagarin launched into space from Baikonur"
+      },
+      {
+        "front": "December 1986",
+        "back": "Zheltoksan youth protests in Almaty"
+      },
+      {
+        "front": "29 August 1991",
+        "back": "Semipalatinsk nuclear test site closed"
+      },
+      {
+        "front": "1 December 1991",
+        "back": "First presidential election"
+      },
+      {
         "front": "16 December 1991",
         "back": "Independence of Kazakhstan"
       },
       {
+        "front": "15 November 1993",
+        "back": "National currency tenge introduced"
+      },
+      {
+        "front": "30 August 1995",
+        "back": "Current Constitution adopted"
+      },
+      {
         "front": "1997",
         "back": "Capital moved to Astana"
+      },
+      {
+        "front": "2017",
+        "back": "EXPO 2017 held in Astana"
       }
     ]
   },
@@ -282,7 +707,6 @@
     "id": 12,
     "title": "World War II",
     "category": "History",
-    "emoji": "📜",
     "description": "Key events and dates of World War II.",
     "cards": [
       {
@@ -290,21 +714,81 @@
         "back": "Germany invades Poland, the war begins"
       },
       {
+        "front": "3 September 1939",
+        "back": "Britain and France declare war on Germany"
+      },
+      {
+        "front": "17 September 1939",
+        "back": "USSR invades Poland from the east"
+      },
+      {
+        "front": "9 April 1940",
+        "back": "Germany invades Denmark and Norway"
+      },
+      {
+        "front": "10 May 1940",
+        "back": "Germany invades France and the Low Countries"
+      },
+      {
+        "front": "22 June 1940",
+        "back": "France signs an armistice with Germany"
+      },
+      {
+        "front": "July–October 1940",
+        "back": "Battle of Britain"
+      },
+      {
         "front": "22 June 1941",
         "back": "Germany attacks the USSR"
       },
       {
+        "front": "5 December 1941",
+        "back": "Soviet counteroffensive near Moscow begins"
+      },
+      {
+        "front": "7 December 1941",
+        "back": "Japan attacks Pearl Harbor"
+      },
+      {
+        "front": "4–7 June 1942",
+        "back": "Battle of Midway"
+      },
+      {
+        "front": "2 February 1943",
+        "back": "German forces surrender at Stalingrad"
+      },
+      {
+        "front": "July–August 1943",
+        "back": "Battle of Kursk"
+      },
+      {
+        "front": "27 January 1944",
+        "back": "Siege of Leningrad fully lifted"
+      },
+      {
+        "front": "6 June 1944",
+        "back": "D-Day: Allied landings in Normandy"
+      },
+      {
+        "front": "2 May 1945",
+        "back": "Berlin surrenders to the Red Army"
+      },
+      {
         "front": "8–9 May 1945",
         "back": "Germany surrenders"
+      },
+      {
+        "front": "6 August 1945",
+        "back": "Atomic bomb dropped on Hiroshima"
+      },
+      {
+        "front": "9 August 1945",
+        "back": "Atomic bomb dropped on Nagasaki"
+      },
+      {
+        "front": "2 September 1945",
+        "back": "Japan surrenders, the war ends"
       }
     ]
-  },
-  {
-    "id": 13,
-    "title": "My New Deck",
-    "category": "Programming",
-    "emoji": "🆕",
-    "description": "A deck without cards yet, it shows the empty state on the detail screen.",
-    "cards": []
   }
 ]
